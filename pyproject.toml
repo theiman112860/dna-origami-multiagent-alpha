@@ -1,0 +1,10 @@
+[project]
+name = "dnaorigami-alpha"
+version = "0.1.0-alpha"
+description = "Alpha playground for a multi-agent DNA origami design workflow. Not order-ready."
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

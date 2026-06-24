@@ -1,0 +1,11 @@
+{
+  "version": "v1508_1_COLAB_OPENABLE_ONE_CLICK_NOTEBOOK_AND_OUTPUT_ZIPPER",
+  "repo_release": "0.1.2-colab-openable",
+  "main_notebook_to_upload": "v0_1_2_COLAB_UPLOAD_THIS_ONE_CLICK_DEMO.ipynb",
+  "outputs_zip_created_by_notebook": "/content/dna_origami_alpha_one_click_outputs.zip",
+  "ready_for_final_CAD_export": false,
+  "ready_for_ordering": false,
+  "vendor_order_readiness": "blocked",
+  "wetlab_readiness": "blocked",
+  "external_review_required_for_alpha": false
+}

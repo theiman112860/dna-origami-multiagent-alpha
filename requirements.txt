@@ -1,0 +1,8 @@
+pandas>=2.0
+nbformat>=5.0
+pytest>=7.0
+
+# Optional backends for later versions:
+# scadnano
+# primer3-py
+# nupack
