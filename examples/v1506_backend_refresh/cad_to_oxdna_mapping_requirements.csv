@@ -1,0 +1,7 @@
+requirement_id,requirement,status,needed_for
+OXMAP_001,Generate oxDNA top/dat from real CAD route rather than synthetic line coordinates.,blocked,true_backend_ready
+OXMAP_002,"Preserve scaffold/staple strand identity across scadnano, caDNAno, and oxDNA.",blocked,traceability
+OXMAP_003,Crossover placement must be explicit and validated before oxDNA conversion.,blocked,valid_topology
+OXMAP_004,No fake pseudo-bonds may be exported as oxDNA bonded neighbors.,pass,avoid_previous_distance_error
+OXMAP_005,CAD-derived oxDNA candidate must pass same survival controller threshold as synthetic champion.,pending,backend_comparison
+OXMAP_006,External expert review must approve CAD route semantics before ordering.,blocked,ordering

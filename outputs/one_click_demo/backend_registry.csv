@@ -1,0 +1,9 @@
+plugin_id,status,real_backend_required
+requirements_parser,implemented_alpha,False
+candidate_generator,implemented_alpha,False
+internal_review_gate,implemented_alpha,False
+github_alpha_selftest,implemented_alpha,False
+scadnano_roundtrip,blocked_future_work,True
+cadnano_v2_validation,blocked_future_work,True
+cad_derived_oxdna,blocked_future_work,True
+external_review,not_available_optional,False

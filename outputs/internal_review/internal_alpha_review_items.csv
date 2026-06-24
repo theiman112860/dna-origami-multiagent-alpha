@@ -1,0 +1,7 @@
+review_id,pass,detail
+ALPHA_001,True,repo imports and alpha gates are closed
+ALPHA_002,True,external review/lab help not required for GitHub alpha
+ALPHA_003,True,community feedback may be accepted as optional
+ALPHA_004,False,real scadnano roundtrip is future work
+ALPHA_005,False,CAD-derived oxDNA conversion is future work
+ALPHA_006,True,no final CAD export/order/wet-lab readiness claims

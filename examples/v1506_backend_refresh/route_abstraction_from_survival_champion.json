@@ -1,0 +1,254 @@
+{
+  "route_id": "ROUTE_FROM_SYNTHETIC_SURVIVAL_CHAMPION_V1506",
+  "created_at": "2026-06-24T11:55:26.596374+00:00",
+  "source_champion": {
+    "candidate_id": "RESCUE_line_s0p66_dt0p0000025",
+    "mode": "synthetic_line_oxdna",
+    "spacing": 0.66,
+    "dt": "0.0000025",
+    "validated_replicate_steps": 10000,
+    "replicate_pass_count": 3,
+    "replicate_attempt_count": 3,
+    "extension_failure_step_target": 15000,
+    "extension_failure_pair": [
+      161,
+      160
+    ],
+    "extension_failure_distance": 0.250013,
+    "source": "v1505_1"
+  },
+  "status": "route_abstraction_not_final",
+  "construct_family": "multistate_gripper_precursor_placeholder",
+  "design_intent": "carry forward survival-tested geometry into real CAD backend refresh",
+  "states": [
+    "closed_placeholder",
+    "half_open_placeholder",
+    "open_placeholder"
+  ],
+  "helices": [
+    {
+      "helix_id": 0,
+      "name": "HELIX_01",
+      "max_offset": 32,
+      "grid": "square_placeholder",
+      "position": {
+        "x": 0.0,
+        "y": -10.0,
+        "z": 0.0
+      },
+      "source": "synthetic_line_survival_mapping"
+    },
+    {
+      "helix_id": 1,
+      "name": "HELIX_02",
+      "max_offset": 32,
+      "grid": "square_placeholder",
+      "position": {
+        "x": 0.0,
+        "y": -6.0,
+        "z": 0.0
+      },
+      "source": "synthetic_line_survival_mapping"
+    },
+    {
+      "helix_id": 2,
+      "name": "HELIX_03",
+      "max_offset": 32,
+      "grid": "square_placeholder",
+      "position": {
+        "x": 0.0,
+        "y": -2.0,
+        "z": 0.0
+      },
+      "source": "synthetic_line_survival_mapping"
+    },
+    {
+      "helix_id": 3,
+      "name": "HELIX_04",
+      "max_offset": 32,
+      "grid": "square_placeholder",
+      "position": {
+        "x": 0.0,
+        "y": 2.0,
+        "z": 0.0
+      },
+      "source": "synthetic_line_survival_mapping"
+    },
+    {
+      "helix_id": 4,
+      "name": "HELIX_05",
+      "max_offset": 32,
+      "grid": "square_placeholder",
+      "position": {
+        "x": 0.0,
+        "y": 6.0,
+        "z": 0.0
+      },
+      "source": "synthetic_line_survival_mapping"
+    },
+    {
+      "helix_id": 5,
+      "name": "HELIX_06",
+      "max_offset": 32,
+      "grid": "square_placeholder",
+      "position": {
+        "x": 0.0,
+        "y": 10.0,
+        "z": 0.0
+      },
+      "source": "synthetic_line_survival_mapping"
+    }
+  ],
+  "strands": [
+    {
+      "strand_id": 0,
+      "name": "synthetic_survival_strand_1",
+      "domains": [
+        {
+          "helix": 0,
+          "start": 0,
+          "end": 32,
+          "forward": true,
+          "sequence": "GCATCAACTCTACTAATAGTAGTAGCATTGTG",
+          "role": "placeholder_domain"
+        }
+      ],
+      "is_scaffold": true,
+      "order_ready": false
+    },
+    {
+      "strand_id": 1,
+      "name": "synthetic_survival_strand_2",
+      "domains": [
+        {
+          "helix": 1,
+          "start": 0,
+          "end": 32,
+          "forward": false,
+          "sequence": "TATTTTCATTTGTGGCGCGAGCTGAAAAGCTA",
+          "role": "placeholder_domain"
+        }
+      ],
+      "is_scaffold": false,
+      "order_ready": false
+    },
+    {
+      "strand_id": 2,
+      "name": "synthetic_survival_strand_3",
+      "domains": [
+        {
+          "helix": 2,
+          "start": 0,
+          "end": 32,
+          "forward": true,
+          "sequence": "ATTTCGCAAATGGTCAACAACCTGTTTAGTAC",
+          "role": "placeholder_domain"
+        }
+      ],
+      "is_scaffold": false,
+      "order_ready": false
+    },
+    {
+      "strand_id": 3,
+      "name": "synthetic_survival_strand_4",
+      "domains": [
+        {
+          "helix": 3,
+          "start": 0,
+          "end": 32,
+          "forward": false,
+          "sequence": "GAACGAGTAGATTTAGTTTGACTATTAGATGC",
+          "role": "placeholder_domain"
+        }
+      ],
+      "is_scaffold": false,
+      "order_ready": false
+    },
+    {
+      "strand_id": 4,
+      "name": "synthetic_survival_strand_5",
+      "domains": [
+        {
+          "helix": 4,
+          "start": 0,
+          "end": 32,
+          "forward": true,
+          "sequence": "CATTCCATATAACAGTTGATTCCCAATCCTTT",
+          "role": "placeholder_domain"
+        }
+      ],
+      "is_scaffold": false,
+      "order_ready": false
+    },
+    {
+      "strand_id": 5,
+      "name": "synthetic_survival_strand_6",
+      "domains": [
+        {
+          "helix": 5,
+          "start": 0,
+          "end": 32,
+          "forward": false,
+          "sequence": "TTATGCAACTAAAGTACGGTGTCTGGAAGTAA",
+          "role": "placeholder_domain"
+        }
+      ],
+      "is_scaffold": false,
+      "order_ready": false
+    }
+  ],
+  "crossovers": [
+    {
+      "crossover_id": "CX_REQ_01",
+      "from_helix": 0,
+      "to_helix": 1,
+      "offset": null,
+      "status": "required_but_unresolved",
+      "reason": "true CAD routing/crossover placement not implemented in this backend refresh"
+    },
+    {
+      "crossover_id": "CX_REQ_02",
+      "from_helix": 1,
+      "to_helix": 2,
+      "offset": null,
+      "status": "required_but_unresolved",
+      "reason": "true CAD routing/crossover placement not implemented in this backend refresh"
+    },
+    {
+      "crossover_id": "CX_REQ_03",
+      "from_helix": 2,
+      "to_helix": 3,
+      "offset": null,
+      "status": "required_but_unresolved",
+      "reason": "true CAD routing/crossover placement not implemented in this backend refresh"
+    },
+    {
+      "crossover_id": "CX_REQ_04",
+      "from_helix": 3,
+      "to_helix": 4,
+      "offset": null,
+      "status": "required_but_unresolved",
+      "reason": "true CAD routing/crossover placement not implemented in this backend refresh"
+    },
+    {
+      "crossover_id": "CX_REQ_05",
+      "from_helix": 4,
+      "to_helix": 5,
+      "offset": null,
+      "status": "required_but_unresolved",
+      "reason": "true CAD routing/crossover placement not implemented in this backend refresh"
+    }
+  ],
+  "notes": [
+    "This route is a materialization scaffold, not a validated DNA-origami CAD route.",
+    "The synthetic oxDNA line topology had 6 molecules x 32 bases = 192 bases.",
+    "A true scadnano/caDNAno backend must replace placeholder routing before final export."
+  ],
+  "hard_gates": {
+    "ready_for_final_CAD_export": false,
+    "ready_for_ordering": false,
+    "vendor_order_readiness": "blocked",
+    "wetlab_readiness": "blocked",
+    "external_review_status": "pending"
+  }
+}

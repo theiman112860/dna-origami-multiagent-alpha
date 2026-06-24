@@ -1,0 +1,27 @@
+{
+  "brief": "Design a DNA-origami multistate gripper precursor that opens and closes\nin response to a molecular trigger, with a long-term path toward a gradient-following nanorobot.",
+  "detected_keywords": [
+    "gripper",
+    "trigger",
+    "gradient",
+    "nanorobot",
+    "multistate",
+    "open",
+    "close"
+  ],
+  "construct_family": "multistate_gripper_precursor",
+  "long_term_goal": "gradient_following_nanorobot",
+  "states_required": [
+    "closed",
+    "half_open",
+    "open"
+  ],
+  "hard_gates": {
+    "ready_for_final_CAD_export": false,
+    "ready_for_ordering": false,
+    "vendor_order_readiness": "blocked",
+    "wetlab_readiness": "blocked",
+    "external_review_status": "not_available",
+    "review_mode": "internal_alpha_selftest"
+  }
+}

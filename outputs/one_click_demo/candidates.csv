@@ -1,0 +1,9 @@
+candidate_id,family,description,spacing,dt,states,order_ready
+CAND_001_GRIPPER_SIMPLE_LINE,GRIPPER_SIMPLE_LINE,synthetic oxDNA survival-style line scaffold,0.66,0.0000025,"closed,half_open,open",False
+CAND_002_GRIPPER_SIMPLE_LINE,GRIPPER_SIMPLE_LINE,synthetic oxDNA survival-style line scaffold,0.68,0.0000025,"closed,half_open,open",False
+CAND_003_GRIPPER_SIMPLE_LINE,GRIPPER_SIMPLE_LINE,synthetic oxDNA survival-style line scaffold,0.72,0.00001,"closed,half_open,open",False
+CAND_004_GRIPPER_SIMPLE_LINE,GRIPPER_SIMPLE_LINE,synthetic oxDNA survival-style line scaffold,0.8,0.00001,"closed,half_open,open",False
+CAND_005_GRIPPER_ROTATING_A1,GRIPPER_ROTATING_A1,rotating orientation placeholder,0.66,0.0000025,"closed,half_open,open",False
+CAND_006_GRIPPER_ROTATING_A1,GRIPPER_ROTATING_A1,rotating orientation placeholder,0.68,0.0000025,"closed,half_open,open",False
+CAND_007_GRIPPER_ROTATING_A1,GRIPPER_ROTATING_A1,rotating orientation placeholder,0.72,0.00001,"closed,half_open,open",False
+CAND_008_GRIPPER_ROTATING_A1,GRIPPER_ROTATING_A1,rotating orientation placeholder,0.8,0.00001,"closed,half_open,open",False

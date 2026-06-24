@@ -1,0 +1,13 @@
+check_id,pass,detail
+BACKEND_001_survival_champion_manifest,True,RESCUE_line_s0p66_dt0p0000025
+BACKEND_002_route_abstraction_created,True,route_abstraction_from_survival_champion.json
+BACKEND_003_scadnano_style_json_created,True,"placeholder, not final"
+BACKEND_004_cadnano_v2_style_json_created,True,"placeholder, not final"
+BACKEND_005_cross_format_traceability_created,True,6 rows
+BACKEND_006_real_scadnano_library_roundtrip,False,not yet run
+BACKEND_007_real_cadnano_import_validation,False,not yet run
+BACKEND_008_cad_derived_oxdna_conversion,False,not yet implemented
+BACKEND_009_cad_derived_oxdna_survival,False,not yet run
+BACKEND_010_external_review,False,pending
+BACKEND_011_final_CAD_export_closed,True,closed
+BACKEND_012_ordering_closed,True,closed

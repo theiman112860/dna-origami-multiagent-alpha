@@ -1,0 +1,16 @@
+{
+  "backend_refresh_score": 58.33,
+  "backend_refresh_pass": false,
+  "prototype_artifacts_created": true,
+  "true_backend_ready": false,
+  "real_scadnano_roundtrip": false,
+  "real_cadnano_validation": false,
+  "cad_derived_oxdna_conversion": false,
+  "cad_derived_oxdna_survival": false,
+  "ready_for_final_CAD_export": false,
+  "ready_for_ordering": false,
+  "vendor_order_readiness": "blocked",
+  "wetlab_readiness": "blocked",
+  "external_review_status": "pending",
+  "recommended_next_notebook": "v1507_SCADNANO_LIBRARY_ROUNDTRIP_AND_CAD_DERIVED_OXDNA_PLAN"
+}

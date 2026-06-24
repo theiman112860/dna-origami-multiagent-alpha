@@ -1,0 +1,5 @@
+Design a DNA-origami-based multistate gripper precursor that can open and close
+in response to a molecular trigger, with a longer-term path toward a gradient-following
+DNA-origami nanorobot. The first construct should be computationally testable,
+exportable to CAD-like files, sequence-traceable, and compatible with oxDNA survival
+screening. Do not mark anything as order-ready without external review.

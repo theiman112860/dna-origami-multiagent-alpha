@@ -1,0 +1,13 @@
+check_id,pass,detail
+survival_champion_manifest,True,synthetic 10k-step milestone available
+route_abstraction,True,placeholder route available
+scadnano_style_json,True,placeholder only
+cadnano_v2_style_json,True,placeholder only
+internal_alpha_selftest,True,replaces external-review dependency for GitHub alpha
+external_review,True,not available; no longer required for alpha playground
+real_scadnano_roundtrip,False,future backend work
+real_cadnano_validation,False,future backend work
+cad_derived_oxdna_conversion,False,future backend work
+final_export_closed,True,closed
+ordering_closed,True,closed
+wetlab_closed,True,closed

@@ -1,0 +1,16 @@
+{
+  "candidate_id": "RESCUE_line_s0p66_dt0p0000025",
+  "mode": "synthetic_line_oxdna",
+  "spacing": 0.66,
+  "dt": "0.0000025",
+  "validated_replicate_steps": 10000,
+  "replicate_pass_count": 3,
+  "replicate_attempt_count": 3,
+  "extension_failure_step_target": 15000,
+  "extension_failure_pair": [
+    161,
+    160
+  ],
+  "extension_failure_distance": 0.250013,
+  "source": "v1505_1"
+}

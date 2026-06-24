@@ -1,0 +1,6 @@
+question_id,question,reviewer
+REV_001,"Does the route abstraction represent a meaningful gripper precursor, or only a synthetic line scaffold?",external_expert
+REV_002,Which strands should be scaffold vs staples in a true routed design?,external_expert
+REV_003,Where should crossovers be placed for a physically meaningful multi-helix construct?,external_expert
+REV_004,What scadnano/caDNAno backend should be considered authoritative?,external_expert
+REV_005,What survival threshold should CAD-derived oxDNA meet before wet-lab discussion?,external_expert

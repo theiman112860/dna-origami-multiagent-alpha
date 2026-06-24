@@ -1,0 +1,8 @@
+{
+  "ready_for_final_CAD_export": false,
+  "ready_for_ordering": false,
+  "vendor_order_readiness": "blocked",
+  "wetlab_readiness": "blocked",
+  "external_review_status": "not_available",
+  "review_mode": "internal_alpha_selftest"
+}

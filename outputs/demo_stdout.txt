@@ -1,0 +1,22 @@
+Alpha demo completed.
+Final gates:
+{
+  "ready_for_final_CAD_export": false,
+  "ready_for_ordering": false,
+  "vendor_order_readiness": "blocked",
+  "wetlab_readiness": "blocked",
+  "external_review_status": "not_available",
+  "review_mode": "internal_alpha_selftest"
+}
+Internal alpha review:
+{
+  "alpha_publishable_without_external_review": true,
+  "external_review_required_for_alpha": false,
+  "external_review_status": "not_available",
+  "review_mode": "internal_alpha_selftest",
+  "true_backend_ready": false,
+  "ready_for_final_CAD_export": false,
+  "ready_for_ordering": false,
+  "vendor_order_readiness": "blocked",
+  "wetlab_readiness": "blocked"
+}

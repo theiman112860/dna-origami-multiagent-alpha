@@ -1,0 +1,180 @@
+{
+  "version": "v1506_scadnano_style_placeholder",
+  "grid": "square",
+  "helices": [
+    {
+      "idx": 0,
+      "max_offset": 32,
+      "grid_position": [
+        0,
+        0
+      ],
+      "position": [
+        0.0,
+        -10.0,
+        0.0
+      ]
+    },
+    {
+      "idx": 1,
+      "max_offset": 32,
+      "grid_position": [
+        1,
+        0
+      ],
+      "position": [
+        0.0,
+        -6.0,
+        0.0
+      ]
+    },
+    {
+      "idx": 2,
+      "max_offset": 32,
+      "grid_position": [
+        2,
+        0
+      ],
+      "position": [
+        0.0,
+        -2.0,
+        0.0
+      ]
+    },
+    {
+      "idx": 3,
+      "max_offset": 32,
+      "grid_position": [
+        3,
+        0
+      ],
+      "position": [
+        0.0,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "idx": 4,
+      "max_offset": 32,
+      "grid_position": [
+        4,
+        0
+      ],
+      "position": [
+        0.0,
+        6.0,
+        0.0
+      ]
+    },
+    {
+      "idx": 5,
+      "max_offset": 32,
+      "grid_position": [
+        5,
+        0
+      ],
+      "position": [
+        0.0,
+        10.0,
+        0.0
+      ]
+    }
+  ],
+  "strands": [
+    {
+      "name": "synthetic_survival_strand_1",
+      "is_scaffold": true,
+      "domains": [
+        {
+          "helix": 0,
+          "forward": true,
+          "start": 0,
+          "end": 32
+        }
+      ],
+      "sequence": "GCATCAACTCTACTAATAGTAGTAGCATTGTG",
+      "color": "#888888"
+    },
+    {
+      "name": "synthetic_survival_strand_2",
+      "is_scaffold": false,
+      "domains": [
+        {
+          "helix": 1,
+          "forward": false,
+          "start": 0,
+          "end": 32
+        }
+      ],
+      "sequence": "TATTTTCATTTGTGGCGCGAGCTGAAAAGCTA",
+      "color": "#3366cc"
+    },
+    {
+      "name": "synthetic_survival_strand_3",
+      "is_scaffold": false,
+      "domains": [
+        {
+          "helix": 2,
+          "forward": true,
+          "start": 0,
+          "end": 32
+        }
+      ],
+      "sequence": "ATTTCGCAAATGGTCAACAACCTGTTTAGTAC",
+      "color": "#3366cc"
+    },
+    {
+      "name": "synthetic_survival_strand_4",
+      "is_scaffold": false,
+      "domains": [
+        {
+          "helix": 3,
+          "forward": false,
+          "start": 0,
+          "end": 32
+        }
+      ],
+      "sequence": "GAACGAGTAGATTTAGTTTGACTATTAGATGC",
+      "color": "#3366cc"
+    },
+    {
+      "name": "synthetic_survival_strand_5",
+      "is_scaffold": false,
+      "domains": [
+        {
+          "helix": 4,
+          "forward": true,
+          "start": 0,
+          "end": 32
+        }
+      ],
+      "sequence": "CATTCCATATAACAGTTGATTCCCAATCCTTT",
+      "color": "#3366cc"
+    },
+    {
+      "name": "synthetic_survival_strand_6",
+      "is_scaffold": false,
+      "domains": [
+        {
+          "helix": 5,
+          "forward": false,
+          "start": 0,
+          "end": 32
+        }
+      ],
+      "sequence": "TTATGCAACTAAAGTACGGTGTCTGGAAGTAA",
+      "color": "#3366cc"
+    }
+  ],
+  "modifications_in_design": {},
+  "vendor_fields": {
+    "order_ready": false
+  },
+  "metadata": {
+    "source": "v1506_REAL_SCADNANO_CADNANO_BACKEND_REFRESH_FROM_CHAMPION",
+    "not_final_export": true,
+    "external_review_required": true,
+    "warning": "scadnano-style JSON scaffold only; not guaranteed valid for scadnano library import."
+  }
+}

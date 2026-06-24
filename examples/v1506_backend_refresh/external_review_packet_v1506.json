@@ -1,0 +1,51 @@
+{
+  "packet_version": "v1506_REAL_SCADNANO_CADNANO_BACKEND_REFRESH_FROM_CHAMPION",
+  "created_at": "2026-06-24T11:55:26.646933+00:00",
+  "status": "backend_refresh_review_packet",
+  "source_champion": {
+    "candidate_id": "RESCUE_line_s0p66_dt0p0000025",
+    "mode": "synthetic_line_oxdna",
+    "spacing": 0.66,
+    "dt": "0.0000025",
+    "validated_replicate_steps": 10000,
+    "replicate_pass_count": 3,
+    "replicate_attempt_count": 3,
+    "extension_failure_step_target": 15000,
+    "extension_failure_pair": [
+      161,
+      160
+    ],
+    "extension_failure_distance": 0.250013,
+    "source": "v1505_1"
+  },
+  "route_abstraction_file": "route_abstraction_from_survival_champion.json",
+  "scadnano_style_file": "scadnano_style_placeholder_not_final.scadnano.json",
+  "cadnano_v2_style_file": "cadnano_v2_style_placeholder_not_final.json",
+  "mapping_requirements_file": "cad_to_oxdna_mapping_requirements.csv",
+  "traceability_file": "backend_cross_format_traceability.csv",
+  "backend_summary": {
+    "backend_refresh_score": 58.33,
+    "backend_refresh_pass": false,
+    "prototype_artifacts_created": true,
+    "true_backend_ready": false,
+    "real_scadnano_roundtrip": false,
+    "real_cadnano_validation": false,
+    "cad_derived_oxdna_conversion": false,
+    "cad_derived_oxdna_survival": false,
+    "ready_for_final_CAD_export": false,
+    "ready_for_ordering": false,
+    "vendor_order_readiness": "blocked",
+    "wetlab_readiness": "blocked",
+    "external_review_status": "pending",
+    "recommended_next_notebook": "v1507_SCADNANO_LIBRARY_ROUNDTRIP_AND_CAD_DERIVED_OXDNA_PLAN"
+  },
+  "core_conclusion": "Synthetic survival is strong, but true CAD/backend materialization is still blocked.",
+  "review_questions_file": "external_review_questions.csv",
+  "hard_gates": {
+    "ready_for_final_CAD_export": false,
+    "ready_for_ordering": false,
+    "vendor_order_readiness": "blocked",
+    "wetlab_readiness": "blocked",
+    "external_review_status": "pending"
+  }
+}
