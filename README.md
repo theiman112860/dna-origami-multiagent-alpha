@@ -5,7 +5,7 @@
 
 # DNA-Origami Multi-Agent Design System — Alpha Playground
 
-This repository is an **alpha playground** for a multi-agent DNA-origami design workflow.
+This repository is an **alpha playground** for a Multi-agentic Workflow for Designing, Simulating, and Repairing Structural DNA Nanotechnology Devices.
 
 It is **not** an order-ready DNA origami design engine, not a wet-lab protocol generator, and not a validated nanorobot designer.
 
